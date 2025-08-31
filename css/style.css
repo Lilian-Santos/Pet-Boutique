@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+
+h1 {
+  font-size: 60px;
+  margin-bottom: 40px;
+  font-weight: 800;
+}
+
+h3 {
+  font-size: 36px;
+  color: #3c184e;
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.bolderText {
+  font-weight: 700;
+  font-style: italic;
+}
+
+/*Banner*/
+#banner {
+  background-image: url("/img/banner-topo.jpg");
+  background-position: center;
+  background-size: cover;
+  padding: 30px 60px;
+}
+
+#banner > #topo {
+  max-width: 250px;
+  color: #3c184e;
+}
+
+#banner > #topo > #logo {
+  margin-bottom: 5px;
+}
+
+#banner > #topo > #logo > img {
+  width: 30px;
+  height: auto;
+  margin-right: 5px;
+}
+
+#banner > #topo > #logo > #title {
+  font-size: 35px;
+  font-weight: 400;
+  display: inline-block;
+}
+
+#banner > #topo > #slogan {
+  font-size: 14px;
+  text-align: center;
+}
+
+#banner > #tituloBanner {
+  max-width: 1024px;
+  background-color: #ffffffc4;
+  text-align: center;
+  padding: 40px;
+  margin: 70px auto 0px auto;
+  border-radius: 10px;
+  color: #3c184e;
+  box-shadow: 0px 8px 32px #1f26875e;
+}
+
+#banner > #tituloBanner > #whatsapp {
+  background-color: #3c184e;
+  width: 200px;
+  padding: 10px 25px;
+  margin: 0px auto;
+  border-radius: 10px;
+  font-size: 20px;
+  text-align: center;
+}
+
+#banner > #tituloBanner > #whatsapp > a {
+  color: #fff;
+}
+
+#banner > #tituloBanner > #whatsapp > img {
+  width: 20px;
+  height: auto;
+}
+
+/*Serviços*/
+#servicos {
+  padding: 120px 80px;
+}
+
+ul {
+  max-width: 800px;
+  margin: 0px auto 50px auto;
+  color: #3c184e;
+  list-style: square;
+}
+
+#servicos > ul > li {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+#servicos > #imagemServicos {
+  max-width: 800px;
+  margin: 0px auto;
+  text-align: center;
+}
+
+#servicos > #imagemServicos > img {
+  border-radius: 5px;
+  box-shadow: 3px 6px 10px 6px #0000005c;
+}
+
+/*Faixas das redes sociais*/
+#redesSociais {
+  background-color: #3c184e;
+  color: #fff;
+  padding: 120px 80px;
+  text-align: center;
+}
+
+#redesSociais > p {
+  max-width: 800px;
+  margin: 0px auto 50px auto;
+  font-size: 40px;
+}
+
+#redesSociais > #iconesRedesSociais > a {
+  margin: 0px 20px;
+}
+
+#redesSociais > #iconesRedesSociais > a > img {
+  height: 50px;
+  width: 50px;
+}
+
+/*Marcas*/
+#marcas {
+  padding: 120px 80px;
+  text-align: center;
+}
+
+#marcas > .imagensMarcas {
+  max-width: 800px;
+  margin: 0px auto;
+}
+
+#marcas > .imagensMarcas > img {
+  width: 148px;
+  margin: 0px 15px;
+}
+
+/*Onde estamos*/
+#ondeEstamos {
+  padding: 120px 80px;
+  text-align: center;
+}
+
+#ondeEstamos > p {
+  font-size: 20px;
+  color: #3c184e;
+  margin-bottom: 45px;
+}
+
+#ondeEstamos > iframe {
+  width: 800px;
+  height: 450px;
+}
+
+/*Rodape*/
+#rodape {
+  background-color: #3c184e;
+  padding: 10px 0px;
+}
+
+#rodape > p {
+  font-size: 12px;
+  color: #fff;
+  text-align: center;
+}
